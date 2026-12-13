@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto — Gaylord Fucker</title>
+  <meta name="description" content="Contacta a Gaylord Fucker para proyectos de sonido y producción audiovisual.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="index.html" class="nav__brand">GAYLORD<span>FUCKER</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menu">☰</button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html" data-i18n="nav_home">Inicio</a></li>
+        <li><a href="about.html" data-i18n="nav_about">Sobre mí</a></li>
+        <li><a href="services.html" data-i18n="nav_services">Servicios</a></li>
+        <li><a href="portfolio.html" data-i18n="nav_portfolio">Portafolio</a></li>
+        <li><a href="contact.html" class="active" data-i18n="nav_contact">Contacto</a></li>
+        <li>
+          <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+            <span class="lang-active">ES</span><span class="lang-sep">/</span><span>EN</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page">
+    <div class="container container--narrow">
+      <header class="page__header">
+        <span class="section__label" data-i18n="contact_label">Contacto</span>
+        <h1 class="page__title" data-i18n="contact_title">Hablemos</h1>
+        <p class="page__intro" data-i18n="contact_intro">¿Un proyecto, una colaboración, una idea? Escríbeme y lo conversamos.</p>
+      </header>
+
+      <!-- FORMULARIO -->
+      <form class="contact-form" id="contactForm" action="https://formspree.io/f/TU_ID_FORMSPREE" method="POST">
+        <div class="form-row">
+          <label>
+            <span data-i18n="form_name">Nombre</span>
+            <input type="text" name="name" required>
+          </label>
+          <label>
+            <span data-i18n="form_email">Email</span>
+            <input type="email" name="email" required>
+          </label>
+        </div>
+        <label>
+          <span data-i18n="form_subject">Asunto</span>
+          <input type="text" name="subject" required>
+        </label>
+        <label>
+          <span data-i18n="form_message">Mensaje</span>
+          <textarea name="message" rows="6" required></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary" data-i18n="form_submit">Enviar mensaje</button>
+        <p class="form-note" data-i18n="form_note">
+          Para activar el envío, regístrate en formspree.io y reemplaza TU_ID_FORMSPREE en el action del formulario.
+        </p>
+      </form>
+
+      <!-- INFO DE CONTACTO -->
+      <div class="contact-info">
+        <div class="contact-info__item">
+          <span class="contact-info__label" data-i18n="contact_email_label">Email</span>
+          <a href="mailto:kikasoundav@gmail.com">kikasoundav@gmail.com</a>
+        </div>
+        <div class="contact-info__item">
+          <span class="contact-info__label" data-i18n="contact_whatsapp_label">WhatsApp</span>
+          <a href="https://wa.me/573212775028" target="_blank" rel="noopener">+57 321 277 5028</a>
+        </div>
+        <div class="contact-info__item">
+          <span class="contact-info__label">Instagram</span>
+          <a href="https://www.instagram.com/kika_prodofficial" target="_blank" rel="noopener">@kika_prodofficial</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Gaylord Fucker. <span data-i18n="footer_rights">Todos los derechos reservados.</span></p>
+      <div class="footer__social">
+        <a href="https://www.instagram.com/kika_prodofficial" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:kikasoundav@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

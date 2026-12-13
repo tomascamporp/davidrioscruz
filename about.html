@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre mí — Gaylord Fucker</title>
+  <meta name="description" content="Conoce la trayectoria de Gaylord Fucker, Maestro en Música e Ingeniero de Sonido.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="index.html" class="nav__brand">GAYLORD<span>FUCKER</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menu">☰</button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html" data-i18n="nav_home">Inicio</a></li>
+        <li><a href="about.html" class="active" data-i18n="nav_about">Sobre mí</a></li>
+        <li><a href="services.html" data-i18n="nav_services">Servicios</a></li>
+        <li><a href="portfolio.html" data-i18n="nav_portfolio">Portafolio</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact">Contacto</a></li>
+        <li>
+          <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+            <span class="lang-active">ES</span><span class="lang-sep">/</span><span>EN</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page">
+    <div class="container">
+      <header class="page__header">
+        <span class="section__label" data-i18n="about_label">Perfil</span>
+        <h1 class="page__title" data-i18n="about_title">Sobre mí</h1>
+      </header>
+
+      <div class="about-grid">
+        <div class="about-grid__photo">
+          <img src="assets/images/profile.jpg" alt="Gaylord Fucker">
+        </div>
+        <div class="about-grid__bio">
+          <p class="lead" data-i18n="about_lead">
+            Soy Gaylord Fucker, Maestro en Música con énfasis en Ingeniería de Sonido y Composición y MSc en Creación Audiovisual, y me dedico a la producción de sonido para cine y música.
+          </p>
+          <p data-i18n="about_p2">
+            Cuento con 5 años de experiencia en el medio como productor de sonido y audiovisual. También tengo experiencia en composición para cine. Mis intereses son el cine y la música.
+          </p>
+          <p data-i18n="about_p3">
+            Mi formación en la Pontificia Universidad Javeriana (Bogotá) me ha permitido combinar el rigor técnico del sonido con la sensibilidad narrativa de lo audiovisual.
+          </p>
+
+          <div class="about__meta">
+            <div class="about__meta-block">
+              <h4 data-i18n="about_education">Formación</h4>
+              <ul>
+                <li data-i18n="about_edu1">Maestría en Música — énfasis Ing. de Sonido y Composición</li>
+                <li data-i18n="about_edu2">MSc en Creación Audiovisual</li>
+                <li data-i18n="about_edu3">Pontificia Universidad Javeriana, Bogotá</li>
+              </ul>
+            </div>
+            <div class="about__meta-block">
+              <h4 data-i18n="about_languages">Idiomas</h4>
+              <ul>
+                <li data-i18n="about_lang1">Español (nativo)</li>
+                <li data-i18n="about_lang2">Inglés (profesional)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOOLS -->
+      <section class="tools-section">
+        <span class="section__label" data-i18n="tools_label">Herramientas</span>
+        <h2 class="section__title section__title--small" data-i18n="tools_title">Software & plugins</h2>
+        <div class="tools-grid">
+          <span class="tool-badge">Pro Tools</span>
+          <span class="tool-badge">Logic Pro</span>
+          <span class="tool-badge">Ableton Live</span>
+          <span class="tool-badge">DaVinci Resolve</span>
+          <span class="tool-badge">Waves Plugins</span>
+          <span class="tool-badge">Adobe Audition</span>
+          <span class="tool-badge">Premiere Pro</span>
+          <span class="tool-badge">Sibelius</span>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Gaylord Fucker. <span data-i18n="footer_rights">Todos los derechos reservados.</span></p>
+      <div class="footer__social">
+        <a href="https://www.instagram.com/kika_prodofficial" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:kikasoundav@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

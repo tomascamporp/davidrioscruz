@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios — Gaylord Fucker</title>
+  <meta name="description" content="Mezcla, mastering, grabación, sonido en vivo, edición de video, diseño sonoro y fotografía.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="index.html" class="nav__brand">GAYLORD<span>FUCKER</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menu">☰</button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html" data-i18n="nav_home">Inicio</a></li>
+        <li><a href="about.html" data-i18n="nav_about">Sobre mí</a></li>
+        <li><a href="services.html" class="active" data-i18n="nav_services">Servicios</a></li>
+        <li><a href="portfolio.html" data-i18n="nav_portfolio">Portafolio</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact">Contacto</a></li>
+        <li>
+          <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+            <span class="lang-active">ES</span><span class="lang-sep">/</span><span>EN</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page">
+    <div class="container">
+      <header class="page__header">
+        <span class="section__label" data-i18n="services_label">Servicios</span>
+        <h1 class="page__title" data-i18n="services_title">Lo que hago</h1>
+        <p class="page__intro" data-i18n="services_intro">Del estudio al set, del set a la pantalla. Cada proyecto recibe un tratamiento a medida.</p>
+      </header>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-card__num">01</div>
+          <h3 data-i18n="srv1_title">Mezcla musical</h3>
+          <p data-i18n="srv1_desc">Balance, profundidad y carácter. Mezclas para sencillos, EP y álbumes en Pro Tools y Logic.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__num">02</div>
+          <h3 data-i18n="srv2_title">Mastering</h3>
+          <p data-i18n="srv2_desc">Preparación final para distribución, con estándares de loudness y traducción en todos los sistemas.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__num">03</div>
+          <h3 data-i18n="srv3_title">Grabación</h3>
+          <p data-i18n="srv3_desc">Captura en estudio o en locación: voces, instrumentos, ensambles, con enfoque en la interpretación.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__num">04</div>
+          <h3 data-i18n="srv4_title">Sonido en vivo · FOH</h3>
+          <p data-i18n="srv4_desc">Refuerzo sonoro, monitoreo y operación de front-of-house para conciertos, eventos y showcases.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__num">05</div>
+          <h3 data-i18n="srv5_title">Edición de video</h3>
+          <p data-i18n="srv5_desc">Montaje narrativo y rítmico en DaVinci Resolve y Premiere Pro. Del rough cut al color final.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__num">06</div>
+          <h3 data-i18n="srv6_title">Diseño sonoro</h3>
+          <p data-i18n="srv6_desc">Construcción de atmósferas, foley y efectos para cine, series y piezas audiovisuales.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__num">07</div>
+          <h3 data-i18n="srv7_title">Fotografía</h3>
+          <p data-i18n="srv7_desc">Fotografía de producto, retrato y cobertura de eventos con dirección de arte.</p>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Gaylord Fucker. <span data-i18n="footer_rights">Todos los derechos reservados.</span></p>
+      <div class="footer__social">
+        <a href="https://www.instagram.com/kika_prodofficial" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:kikasoundav@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio — Gaylord Fucker</title>
+  <meta name="description" content="Proyectos de sonido, música y audiovisual de Gaylord Fucker.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="index.html" class="nav__brand">GAYLORD<span>FUCKER</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menu">☰</button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html" data-i18n="nav_home">Inicio</a></li>
+        <li><a href="about.html" data-i18n="nav_about">Sobre mí</a></li>
+        <li><a href="services.html" data-i18n="nav_services">Servicios</a></li>
+        <li><a href="portfolio.html" class="active" data-i18n="nav_portfolio">Portafolio</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact">Contacto</a></li>
+        <li>
+          <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+            <span class="lang-active">ES</span><span class="lang-sep">/</span><span>EN</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page">
+    <div class="container">
+      <header class="page__header">
+        <span class="section__label" data-i18n="portfolio_label">Trabajos</span>
+        <h1 class="page__title" data-i18n="portfolio_title">Portafolio</h1>
+        <p class="page__intro" data-i18n="portfolio_intro">Selección de proyectos en sonido, música y audiovisual.</p>
+      </header>
+
+      <!-- FILTROS -->
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Todos</button>
+        <button class="filter-btn" data-filter="audio" data-i18n="filter_audio">Audio</button>
+        <button class="filter-btn" data-filter="video" data-i18n="filter_video">Video</button>
+        <button class="filter-btn" data-filter="live" data-i18n="filter_live">Directo</button>
+        <button class="filter-btn" data-filter="photo" data-i18n="filter_photo">Fotografía</button>
+      </div>
+
+      <!-- GRID PROYECTOS -->
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+
+      <!-- TESTIMONIOS -->
+      <section class="testimonials">
+        <span class="section__label" data-i18n="test_label">Testimonios</span>
+        <h2 class="section__title section__title--small" data-i18n="test_title">Lo que dicen de mi trabajo</h2>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial">
+            <p data-i18n="test1_quote">"[Espacio editable — cita de Natalia Fuentes]"</p>
+            <cite>
+              <strong>Natalia Fuentes</strong>
+              <span data-i18n="test1_role">[Rol / Proyecto — editable]</span>
+            </cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p data-i18n="test2_quote">"[Espacio editable — cita de Andrés Rojas]"</p>
+            <cite>
+              <strong>Andrés Rojas</strong>
+              <span data-i18n="test2_role">[Rol / Proyecto — editable]</span>
+            </cite>
+          </blockquote>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Gaylord Fucker. <span data-i18n="footer_rights">Todos los derechos reservados.</span></p>
+      <div class="footer__social">
+        <a href="https://www.instagram.com/kika_prodofficial" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:kikasoundav@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>
